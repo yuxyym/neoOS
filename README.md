@@ -1,8 +1,7 @@
 # neoOS
-A JavaScript desktop OS that runs in your browser (GPL-3.0). No build step.
+A JavaScript desktop OS that runs in your browser (GPL-3.0).
 
-## Run
-Serve this folder with any static server (`python3 -m http.server`) and open it. Copy `branding/` and `resources/{fonts,sounds}` from the original repo (not included here; the OS degrades gracefully without them).
+I first started working on this in 2022, then in 2026, I revisited this and started thinking about what it could become. So of course, I put it all through Claude and here it is in its vibe-coded form.
 
 ## Architecture
 - `os/kernel.js` owns manifests, PIDs, permissions, and the API bridge. `os/wm.js` owns visible window chrome. `os/shell.js` renders the launcher and taskbar.
